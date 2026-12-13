@@ -1,0 +1,31 @@
+{
+  "search_metadata": {
+    "id": "mock_booking_001",
+    "status": "Success"
+  },
+  "booking_options": [
+    {
+      "together": {
+        "book_with": "IndiGo",
+        "price": 5499,
+        "option_title": "Saver Fare",
+        "baggage_prices": ["1 free carry-on", "15 kg check-in included"],
+        "extensions": ["Free seat selection excluded"],
+        "booking_request": {
+          "url": "https://www.google.com/travel/clk/f?example=1",
+          "post_data": "u=abc"
+        }
+      }
+    },
+    {
+      "departing": {
+        "book_with": "MakeMyTrip",
+        "price": 5650,
+        "option_title": "Standard",
+        "booking_request": {
+          "url": "https://www.google.com/travel/clk/f?example=2"
+        }
+      }
+    }
+  ]
+}

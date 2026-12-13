@@ -1,0 +1,177 @@
+{
+  "search_metadata": {
+    "id": "mock_search_001",
+    "status": "Success",
+    "total_time_taken": 1.42
+  },
+  "best_flights": [
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chennai International Airport",
+            "id": "MAA",
+            "time": "2027-01-15 06:30",
+            "terminal": "T1"
+          },
+          "arrival_airport": {
+            "name": "Indira Gandhi International Airport",
+            "id": "DEL",
+            "time": "2027-01-15 09:20",
+            "terminal": "T3"
+          },
+          "duration": 170,
+          "airplane": "Airbus A321neo",
+          "airline": "IndiGo",
+          "travel_class": "Economy",
+          "flight_number": "6E 204",
+          "legroom": "30 in",
+          "extensions": ["Below average legroom (30 in)"]
+        }
+      ],
+      "total_duration": 170,
+      "carbon_emissions": {
+        "this_flight": 142000,
+        "typical_for_this_route": 168000,
+        "difference_percent": -15
+      },
+      "price": 5499,
+      "type": "One way",
+      "booking_token": "tok_best_nonstop_1234567890"
+    }
+  ],
+  "other_flights": [
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chennai International Airport",
+            "id": "MAA",
+            "time": "2027-01-15 08:00",
+            "terminal": "T1"
+          },
+          "arrival_airport": {
+            "name": "Rajiv Gandhi International Airport",
+            "id": "HYD",
+            "time": "2027-01-15 09:20"
+          },
+          "duration": 80,
+          "airplane": "Airbus A320",
+          "airline": "Air India",
+          "travel_class": "Economy",
+          "flight_number": "AI 545",
+          "legroom": "31 in"
+        },
+        {
+          "departure_airport": {
+            "name": "Rajiv Gandhi International Airport",
+            "id": "HYD",
+            "time": "2027-01-15 11:05"
+          },
+          "arrival_airport": {
+            "name": "Indira Gandhi International Airport",
+            "id": "DEL",
+            "time": "2027-01-15 13:25",
+            "terminal": "T3"
+          },
+          "duration": 140,
+          "airplane": "Airbus A320neo",
+          "airline": "Air India",
+          "travel_class": "Economy",
+          "flight_number": "AI 840",
+          "often_delayed_by_over_30_min": true
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 105,
+          "name": "Rajiv Gandhi International Airport",
+          "id": "HYD",
+          "overnight": false
+        }
+      ],
+      "total_duration": 325,
+      "carbon_emissions": {
+        "this_flight": 195000,
+        "typical_for_this_route": 168000,
+        "difference_percent": 16
+      },
+      "price": 4899,
+      "type": "One way",
+      "booking_token": "tok_other_1stop_1234567890"
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Chennai International Airport",
+            "id": "MAA",
+            "time": "2027-01-15 14:15"
+          },
+          "arrival_airport": {
+            "name": "Chhatrapati Shivaji Maharaj International Airport",
+            "id": "BOM",
+            "time": "2027-01-15 16:10"
+          },
+          "duration": 115,
+          "airline": "Akasa Air",
+          "flight_number": "QP 1102"
+        },
+        {
+          "departure_airport": {
+            "name": "Chhatrapati Shivaji Maharaj International Airport",
+            "id": "BOM",
+            "time": "2027-01-15 18:00"
+          },
+          "arrival_airport": {
+            "name": "Indira Gandhi International Airport",
+            "id": "DEL",
+            "time": "2027-01-15 20:15"
+          },
+          "duration": 135,
+          "airline": "Akasa Air",
+          "flight_number": "QP 1120"
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 110,
+          "name": "Chhatrapati Shivaji Maharaj International Airport",
+          "id": "BOM",
+          "overnight": false
+        }
+      ],
+      "total_duration": 360,
+      "price": 5199,
+      "type": "One way",
+      "booking_token": "tok_other_2_1234567890"
+    }
+  ],
+  "price_insights": {
+    "lowest_price": 4899,
+    "price_level": "typical",
+    "typical_price_range": [4500, 6800],
+    "price_history": [
+      [1767225600, 5200],
+      [1767312000, 4899]
+    ]
+  },
+  "airports": [
+    {
+      "departure": [
+        {
+          "airport": {"id": "MAA", "name": "Chennai International Airport"},
+          "city": "Chennai",
+          "country": "IN"
+        }
+      ],
+      "arrival": [
+        {
+          "airport": {"id": "DEL", "name": "Indira Gandhi International Airport"},
+          "city": "New Delhi",
+          "country": "IN"
+        }
+      ]
+    }
+  ]
+}
