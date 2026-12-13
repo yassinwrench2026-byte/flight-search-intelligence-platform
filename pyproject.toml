@@ -1,0 +1,25 @@
+[project]
+name = "flight-search-intelligence-platform"
+version = "1.0.0"
+description = "Production-oriented Flight Search Intelligence Platform built with Python, Streamlit, SerpAPI Google Flights, and MySQL."
+readme = "README.md"
+requires-python = ">=3.11,<3.15"
+dependencies = [
+    "streamlit>=1.38.0,<2.0.0",
+    "requests>=2.32.0,<3.0.0",
+    "SQLAlchemy>=2.0.30,<3.0.0",
+    "PyMySQL>=1.1.1,<2.0.0",
+    "pandas>=2.2.0,<4.0.0",
+    "altair>=5.3.0,<7.0.0",
+    "python-dotenv>=1.0.1,<2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0,<10.0.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-v --tb=short"
